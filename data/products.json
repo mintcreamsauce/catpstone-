@@ -1,0 +1,10 @@
+[
+  {"id":"p1","name":"유기농 원두 1kg","price":19900,"image":"https://source.unsplash.com/featured/600x400/?coffee,beans","description":"산미가 적고 고소한 블렌드","stock":50},
+  {"id":"p2","name":"프리미엄 녹차","price":12900,"image":"https://source.unsplash.com/featured/600x400/?green%20tea","description":"상쾌한 향과 깊은 풍미","stock":80},
+  {"id":"p3","name":"허브차 세트","price":15900,"image":"https://source.unsplash.com/featured/600x400/?herbal%20tea","description":"캐모마일/루이보스/페퍼민트","stock":60},
+  {"id":"p4","name":"천연 꿀 500g","price":14900,"image":"https://source.unsplash.com/featured/600x400/?honey","description":"국산 아카시아꿀","stock":40},
+  {"id":"p5","name":"수제 그래놀라","price":9900,"image":"https://source.unsplash.com/featured/600x400/?granola","description":"견과류 듬뿍 건강한 간식","stock":70},
+  {"id":"p6","name":"올리브 오일","price":17900,"image":"https://source.unsplash.com/featured/600x400/?olive%20oil","description":"엑스트라버진 콜드프레스","stock":35},
+  {"id":"p7","name":"다크 초콜릿","price":8900,"image":"https://source.unsplash.com/featured/600x400/?dark%20chocolate","description":"카카오 72% 진한 풍미","stock":100},
+  {"id":"p8","name":"건조 망고","price":7900,"image":"https://source.unsplash.com/featured/600x400/?dried%20mango","description":"달콤쫄깃 열대과일 간식","stock":90}
+]

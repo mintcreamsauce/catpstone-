@@ -1,0 +1,48 @@
+// Prisma schema for SQLite
+// datasource and generator
+ datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+ }
+
+ generator client {
+  provider = "prisma-client-js"
+ }
+
+ model User {
+  id           String   @id @default(uuid())
+  email        String   @unique
+  name         String
+  passwordHash String
+  orders       Order[]
+  createdAt    DateTime @default(now())
+ }
+
+ model Product {
+  id          String    @id
+  name        String
+  price       Int
+  image       String
+  description String
+  stock       Int
+  orderItems  OrderItem[]
+ }
+
+ model Order {
+  id        String      @id @default(uuid())
+  userId    String
+  user      User        @relation(fields: [userId], references: [id])
+  items     OrderItem[]
+  total     Int
+  createdAt DateTime    @default(now())
+ }
+
+ model OrderItem {
+  id        String  @id @default(uuid())
+  orderId   String
+  order     Order   @relation(fields: [orderId], references: [id])
+  productId String
+  product   Product @relation(fields: [productId], references: [id])
+  qty       Int
+  price     Int
+ }
